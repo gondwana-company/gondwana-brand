@@ -11,7 +11,11 @@ Gondwana Bilişim projelerinde kullanılan ortak marka varlıkları (logo, ikon,
 | `brand/preloader-logo.png` | `1024x548` PNG | Preloader / dikey logo |
 | `favicons/favicon.ico` | Multi-size ICO | Standart site favicon (16x16, 32x32) |
 | `favicons/favicon.png` | `64x64` PNG | PNG favicon |
-| `badges/` | — | Footer "Designed by Gondwana" rozetleri |
+| `badges/gondwana-logo.png` | `874x175` PNG | Footer rozeti — açık tema (kırpılmış) |
+| `badges/gondwana-logo-dark.png` | `874x175` PNG | Footer rozeti — koyu tema (kırpılmış) |
+| `badges/gondwana-logo-original.png` | `1024x331` PNG | Footer rozeti — açık tema (orijinal) |
+| `badges/gondwana-logo-dark-original.png` | `1024x331` PNG | Footer rozeti — koyu tema (orijinal) |
+| `badges/DesignedByGondwana.tsx` | React / Tailwind | Referans "DESIGNED BY" footer bileşeni |
 
 ## Kullanım Notları
 
