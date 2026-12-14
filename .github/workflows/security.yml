@@ -1,0 +1,10 @@
+name: Security Scan
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  security:
+    uses: gondwana-company/.github/.github/workflows/security-scan.yml@main
